@@ -1,6 +1,6 @@
 # setting some global constants
 %global appname idea
-%global build_ver 263.8311.190
+%global build_ver 263.9005.84
 %global idea_name ideaIU
 
 # disable debuginfo subpackage
@@ -22,7 +22,7 @@
 %global __requires_exclude_from %{_exclude_from}
 
 Name:    intellij-idea-ultimate
-Version: 2026.3.1
+Version: 2026.3.2
 Release: 1%{?dist}
 Summary: Capable and Ergonomic Java IDE - Ultimate Edition
 License: Commercial
